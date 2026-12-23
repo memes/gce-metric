@@ -1,4 +1,4 @@
-FROM alpine:3.25.0 as ca
+FROM alpine:3.25.1 as ca
 RUN apk --no-cache add ca-certificates-bundle=20261020-r0
 
 FROM scratch
